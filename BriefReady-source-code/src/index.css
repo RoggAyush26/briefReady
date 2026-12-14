@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Colour System (Electric Cobalt + Ice Blue) */
+  --color-cobalt: #345BFF;
+  --color-cobalt-hover: #2547DB;
+  --color-cyan: #00D4FF;
+  --color-main-bg: #F2ECE1;
+  --color-card-bg: #FFFFFF;
+  --color-midnight: #101B3C;
+  --color-ice-blue: #B9F2FF;
+  --color-pale-blue: #EAF0FF;
+  --color-border-blue: #DCE5F5;
+  --color-muted-text: #687794;
+  --color-main-text: #172442;
+
+  /* Reusable Typography Variables */
+  --font-family-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-family-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-family-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-family-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-hero: clamp(2.35rem, 4.1vw, 3.65rem);
+  --leading-hero: 1.05;
+  --tracking-hero: -0.032em;
+
+  --text-section: clamp(1.625rem, 2.4vw, 2.25rem);
+  --leading-section: 1.14;
+  --tracking-section: -0.024em;
+
+  --text-doc-title: clamp(1.3rem, 1.75vw, 1.65rem);
+  --leading-doc-title: 1.22;
+  --tracking-doc-title: -0.02em;
+
+  --text-card-title: 1.0625rem;
+  --leading-card-title: 1.32;
+  --tracking-card-title: -0.014em;
+
+  --text-body: 0.9375rem;
+  --leading-body: 1.66;
+
+  --text-ui: 0.875rem;
+  --leading-ui: 1.55;
+
+  --text-meta: 0.75rem;
+  --leading-meta: 1.45;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-family-sans);
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: var(--leading-body);
+    color: var(--color-main-text);
+    background-color: var(--color-main-bg);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-family-display);
+  }
+
+  button, input, textarea, select {
+    font-family: var(--font-family-sans);
+  }
+}
+
+.type-hero {
+  font-family: var(--font-family-display);
+  font-size: var(--text-hero);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-hero);
+  letter-spacing: var(--tracking-hero);
+}
+
+.type-section-heading {
+  font-family: var(--font-family-display);
+  font-size: var(--text-section);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-section);
+  letter-spacing: var(--tracking-section);
+}
+
+.type-doc-title {
+  font-family: var(--font-family-display);
+  font-size: var(--text-doc-title);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-doc-title);
+  letter-spacing: var(--tracking-doc-title);
+}
+
+.type-card-title {
+  font-family: var(--font-family-display);
+  font-size: var(--text-card-title);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-card-title);
+  letter-spacing: var(--tracking-card-title);
+}
+
+.type-body {
+  font-family: var(--font-family-sans);
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+}
+
+.type-meta {
+  font-family: var(--font-family-mono);
+  font-size: var(--text-meta);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

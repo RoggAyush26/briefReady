@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn raw client project requests into structured, editable project briefs with confirmed details, unclear wording, missing decisions, deliverables, and clarification questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
